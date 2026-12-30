@@ -1,0 +1,16 @@
+Line 01: Operating Systems Lab — Linux File System Navigation
+Line 02: Command 01 - man   : Display manual pages for commands
+Line 03: Command 02 - pwd   : Print current working directory
+Line 04: Command 03 - ls    : List directory contents
+Line 05: Command 04 - cd    : Change current directory
+Line 06: Command 05 - mkdir : Create new directories
+Line 07: Command 06 - rmdir : Remove empty directories
+Line 08: Command 07 - touch : Create empty files or update timestamps
+Line 09: Command 08 - cp    : Copy files and directories
+Line 10: Command 09 - mv    : Move or rename files and directories
+Line 11: Command 10 - rm    : Delete files or directories
+Line 12: Command 11 - cat   : Concatenate and display file contents
+Line 13: Command 12 - more  : View file contents page by page
+Line 14: Command 13 - head  : Display first N lines of a file
+Line 15: Command 14 - tail  : Display last N lines of a file
+Line 16: End of Operating Systems Session 1 sample log.
