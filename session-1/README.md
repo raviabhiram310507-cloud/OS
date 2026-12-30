@@ -28,20 +28,26 @@ Logs into an **Ubuntu Linux** environment (via **WSL 2**) and completes both **T
 
 ```text
 .
-├── linux_fs_lab.sh               # Task 1 Bash script (14 file system commands)
-├── misc_commands_lab.sh          # Task 2 Bash script (11 misc commands, >, >>, |)
-├── sample_notes.txt              # 16-line sample text file used by Task 1
-├── test_session1.py              # Automated unittest suite (4/4 tests in WSL Ubuntu)
-├── Linux_Commands_Lab_Report.docx # Complete Session 1 lab report (Word, Task 1 + Task 2)
-├── Linux_Commands_Lab_Report.pdf  # Complete Session 1 lab report (PDF, Task 1 + Task 2)
-├── screenshots/                  # 11 Ubuntu terminal screenshots (01–11)
+├── linux_fs_lab.sh                             # Task 1 [1(1)] Bash script (14 file system commands)
+├── misc_commands_lab.sh                        # Task 2 [1(2)] Bash script (11 misc commands, >, >>, |)
+├── sample_notes.txt                            # 16-line sample text file used by Task 1
+├── test_session1.py                            # Automated unittest suite (4/4 tests in WSL Ubuntu)
+├── Linux_Commands_Lab_Report.docx              # Session 1(1) report (Word) with screenshots 01–07
+├── Linux_Commands_Lab_Report.pdf               # Session 1(1) report (PDF)
+├── Misc_Commands_Redirection_Pipes_Report.docx # Session 1(2) report (Word) with screenshots 08–11
+├── Misc_Commands_Redirection_Pipes_Report.pdf  # Session 1(2) report (PDF)
+├── screenshots/                                # 11 Ubuntu terminal screenshots (01–11)
 └── README.md
 ```
 
 ## Documentation
 
-- [Linux_Commands_Lab_Report.docx](Linux_Commands_Lab_Report.docx)
-- [Linux_Commands_Lab_Report.pdf](Linux_Commands_Lab_Report.pdf)
+- **Session 1(1) — File System Navigation:**
+  - [Linux_Commands_Lab_Report.docx](Linux_Commands_Lab_Report.docx)
+  - [Linux_Commands_Lab_Report.pdf](Linux_Commands_Lab_Report.pdf)
+- **Session 1(2) — Miscellaneous Commands, Redirection & Pipes:**
+  - [Misc_Commands_Redirection_Pipes_Report.docx](Misc_Commands_Redirection_Pipes_Report.docx)
+  - [Misc_Commands_Redirection_Pipes_Report.pdf](Misc_Commands_Redirection_Pipes_Report.pdf)
 
 ## Getting Started (Command Prompt + WSL Ubuntu)
 
