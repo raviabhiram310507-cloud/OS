@@ -8,7 +8,8 @@ Coursework, Linux shell labs, and operating system exercises organized by sessio
 | --- | --- | --- | --- | --- |
 | **Session 1 — 1(1)** | Linux Commands & File System Navigation | [session-1/](session-1/) | [DOCX](session-1/Linux_Commands_Lab_Report.docx) · [PDF](session-1/Linux_Commands_Lab_Report.pdf) · [Screenshots](session-1/screenshots/) | `main` |
 | **Session 1 — 1(2)** | Miscellaneous Commands, Redirection & Pipes | [session-1/](session-1/) | [DOCX](session-1/Misc_Commands_Redirection_Pipes_Report.docx) · [PDF](session-1/Misc_Commands_Redirection_Pipes_Report.pdf) · [Screenshots](session-1/screenshots/) | `main` |
-| **Session 2** | File Permissions, Process Commands & Shell Scripting | [session-2/](session-2/) | [DOCX](session-2/File_Permissions_Processes_Shell_Scripting_Report.docx) · [PDF](session-2/File_Permissions_Processes_Shell_Scripting_Report.pdf) · [Screenshots](session-2/screenshots/) | `main` |
+| **Session 2 — 2(1)** | File Permissions & Ownership | [session-2/](session-2/) | [DOCX](session-2/File_Permissions_Ownership_Report.docx) · [PDF](session-2/File_Permissions_Ownership_Report.pdf) · [Screenshots](session-2/screenshots/) | `main` |
+| **Session 2 — 2(2)** | Process Commands & Shell Scripting | [session-2/](session-2/) | [DOCX](session-2/Process_Commands_Shell_Scripting_Report.docx) · [PDF](session-2/Process_Commands_Shell_Scripting_Report.pdf) · [Screenshots](session-2/screenshots/) | `main` |
 
 ## Quick Run — Session 1 (Linux File System Commands)
 
@@ -43,6 +44,6 @@ python -m unittest discover -v
 ```
 
 ### Session 2 Documentation & Screenshots
-- [File_Permissions_Processes_Shell_Scripting_Report.docx](session-2/File_Permissions_Processes_Shell_Scripting_Report.docx) — Formatted Word lab report with embedded Ubuntu terminal screenshots
-- [File_Permissions_Processes_Shell_Scripting_Report.pdf](session-2/File_Permissions_Processes_Shell_Scripting_Report.pdf) — Exported PDF lab report
+- **2(1) — File Permissions & Ownership:** [File_Permissions_Ownership_Report.docx](session-2/File_Permissions_Ownership_Report.docx) · [File_Permissions_Ownership_Report.pdf](session-2/File_Permissions_Ownership_Report.pdf) (`01`–`03`)
+- **2(2) — Process Commands & Shell Scripting:** [Process_Commands_Shell_Scripting_Report.docx](session-2/Process_Commands_Shell_Scripting_Report.docx) · [Process_Commands_Shell_Scripting_Report.pdf](session-2/Process_Commands_Shell_Scripting_Report.pdf) (`04`–`06`)
 - [session-2/screenshots/](session-2/screenshots/) — Standalone Ubuntu terminal screenshots (`01`–`06`)

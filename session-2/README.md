@@ -23,20 +23,26 @@ Logs into an **Ubuntu Linux** environment (via **WSL 2**) and completes both **T
 
 ```text
 .
-├── permissions_lab.sh                                    # Task 1 Bash script (ls -l, chmod, chown, umask)
-├── process_lab.sh                                        # Task 2 Bash script (ps, top, kill, jobs, bg, fg)
-├── file_management.sh                                    # Task 2 automated .txt backup script
-├── test_session2.py                                      # Automated unittest suite (4/4 tests in WSL Ubuntu)
-├── File_Permissions_Processes_Shell_Scripting_Report.docx # Session 2 lab report (Word) with screenshots
-├── File_Permissions_Processes_Shell_Scripting_Report.pdf  # Session 2 lab report (PDF)
-├── screenshots/                                          # 6 Ubuntu terminal screenshots (01–06)
+├── permissions_lab.sh                          # Task 1 [2(1)] Bash script (ls -l, chmod, chown, umask)
+├── process_lab.sh                              # Task 2 [2(2)] Bash script (ps, top, kill, jobs, bg, fg)
+├── file_management.sh                          # Task 2 [2(2)] automated .txt backup script
+├── test_session2.py                            # Automated unittest suite (4/4 tests in WSL Ubuntu)
+├── File_Permissions_Ownership_Report.docx      # Session 2(1) report (Word) with screenshots 01–03
+├── File_Permissions_Ownership_Report.pdf       # Session 2(1) report (PDF)
+├── Process_Commands_Shell_Scripting_Report.docx # Session 2(2) report (Word) with screenshots 04–06
+├── Process_Commands_Shell_Scripting_Report.pdf  # Session 2(2) report (PDF)
+├── screenshots/                                # 6 Ubuntu terminal screenshots (01–06)
 └── README.md
 ```
 
 ## Documentation
 
-- [File_Permissions_Processes_Shell_Scripting_Report.docx](File_Permissions_Processes_Shell_Scripting_Report.docx)
-- [File_Permissions_Processes_Shell_Scripting_Report.pdf](File_Permissions_Processes_Shell_Scripting_Report.pdf)
+- **Session 2(1) — File Permissions & Ownership:**
+  - [File_Permissions_Ownership_Report.docx](File_Permissions_Ownership_Report.docx)
+  - [File_Permissions_Ownership_Report.pdf](File_Permissions_Ownership_Report.pdf)
+- **Session 2(2) — Process Commands & Shell Scripting:**
+  - [Process_Commands_Shell_Scripting_Report.docx](Process_Commands_Shell_Scripting_Report.docx)
+  - [Process_Commands_Shell_Scripting_Report.pdf](Process_Commands_Shell_Scripting_Report.pdf)
 
 ## Getting Started (Command Prompt + WSL Ubuntu)
 
