@@ -1,8 +1,9 @@
-# Session 1 — Linux File System Navigation & File/Directory Operations
+# Session 1 — Linux Commands & File System Navigation
 
-Logs into an **Ubuntu Linux** environment (via **WSL 2**) and demonstrates essential Linux commands for manual lookup, directory navigation, creating/copying/moving/deleting files and directories, and inspecting file contents:
+Logs into an **Ubuntu Linux** environment (via **WSL 2**) and completes both **Task 1** and **Task 2** from the OS Lab Manual:
 
-`man`, `pwd`, `ls`, `cd`, `mkdir`, `rmdir`, `touch`, `cp`, `mv`, `rm`, `cat`, `more`, `head`, `tail`
+- **Task 1:** `man`, `pwd`, `ls`, `cd`, `mkdir`, `rmdir`, `touch`, `cp`, `mv`, `rm`, `cat`, `more`, `head`, `tail`
+- **Task 2:** `date`, `cal`, `who`, `whoami`, `echo`, `clear`, `history`, `wc`, `sort`, `grep`, `find`, redirection (`>`, `>>`), and pipes (`|`)
 
 ## Command Reference
 
@@ -27,12 +28,13 @@ Logs into an **Ubuntu Linux** environment (via **WSL 2**) and demonstrates essen
 
 ```text
 .
-├── linux_fs_lab.sh               # Automated Bash lab script exercising all 14 Linux commands
-├── sample_notes.txt              # 16-line sample text file used for cat, more, head, tail, cp, mv, rm
-├── test_session1.py              # Automated unittest suite running the script in WSL Ubuntu
-├── Linux_Commands_Lab_Report.docx # Session 1 lab report (Word) with embedded screenshots
-├── Linux_Commands_Lab_Report.pdf  # Session 1 lab report (PDF)
-├── screenshots/                  # 7 Ubuntu terminal screenshots (01–07)
+├── linux_fs_lab.sh               # Task 1 Bash script (14 file system commands)
+├── misc_commands_lab.sh          # Task 2 Bash script (11 misc commands, >, >>, |)
+├── sample_notes.txt              # 16-line sample text file used by Task 1
+├── test_session1.py              # Automated unittest suite (4/4 tests in WSL Ubuntu)
+├── Linux_Commands_Lab_Report.docx # Complete Session 1 lab report (Word, Task 1 + Task 2)
+├── Linux_Commands_Lab_Report.pdf  # Complete Session 1 lab report (PDF, Task 1 + Task 2)
+├── screenshots/                  # 11 Ubuntu terminal screenshots (01–11)
 └── README.md
 ```
 
@@ -111,3 +113,29 @@ python -m unittest discover -v
 7. **Delete Files & Recursive Cleanup (`rm`, `rm -rv`)**
 
    ![rm and cleanup](screenshots/07_rm_and_cleanup.png)
+
+### Task 2 — Miscellaneous Commands, Redirection & Pipes
+
+8. **System Info & Utilities (`date`, `cal`, `who`, `whoami`, `echo`, `clear`, `history`)**
+
+   ![Misc system info commands](screenshots/08_misc_system_info.png)
+
+9. **Counting & Sorting (`wc`, `sort`)**
+
+   ![wc and sort](screenshots/09_wc_and_sort.png)
+
+10. **Pattern & File Searching (`grep`, `find`)**
+
+    ![grep and find](screenshots/10_grep_and_find.png)
+
+11. **Output Redirection & Pipes (`>`, `>>`, `|`)**
+
+    ![Redirection and pipes](screenshots/11_redirection_and_pipes.png)
+
+Run Task 2 script directly:
+
+```cmd
+cd "C:\Users\ABHIRAM\Downloads\OS\session-1"
+wsl -d Ubuntu bash misc_commands_lab.sh
+python -m unittest discover -v
+```

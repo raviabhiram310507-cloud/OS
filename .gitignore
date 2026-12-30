@@ -3,5 +3,7 @@ __pycache__/
 *$py.class
 .pytest_cache/
 lab_workspace/
+misc_workspace/
+s2_workspace/
 .DS_Store
 Thumbs.db
